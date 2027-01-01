@@ -1,0 +1,10 @@
+{
+    "db": "mysql",
+    "dbpass": "kali",
+    "cseBase": "Mobius",
+    "cseId": "/Mobius2",
+    "spId": "//keti.re.kr",
+    "superUser": "Sgrp3admin",
+    "csebaseport": "7579",
+    "useSecure": "enable"
+}
